@@ -1,11 +1,42 @@
-# Inception Engine Systems
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Inception-Engine-Systems/.github/main/assets/ies-studio-masthead.svg" alt="Inception Engine Systems — Clean-Room Software and Interactive Micro-Apps" width="100%" />
+</p>
 
-We build practical, clean-room software across web applications, mobile utilities, developer tools, and AI competition prototypes.
+Independent software studio building clean-room developer utilities, CAD/geometry parsers, application defense primitives, and zero-login browser micro-apps born directly from real engineering solves.
 
-## How We Work
+Every public project runs locally with **zero telemetry**, **zero mandatory third-party runtime dependencies** on its core path, and **automated verification suites** in CI.
 
-- **Public-Ready Quality:** Every shared release ships with automated tests, clean open-source licensing, and zero-setup browser or device demos.
-- **Independent Infrastructure:** Projects run cleanly on standard public hosting and portable developer tooling so teams and communities keep full ownership.
-- **Privacy First:** Offline-capable workflows, local validation, and strict clean-room separation from start to finish.
+---
 
-More at [justinaharoni.com](https://justinaharoni.com).
+### Shipped Tools & Zero-Setup Browser Workbenches
+
+| Project | Interactive Browser Micro-App | License | What It Solves |
+| :--- | :--- | :---: | :--- |
+| **[`ies-baseline`](https://github.com/Inception-Engine-Systems/ies-baseline)** | **[Launch Config Checkup →](https://inception-engine-systems.github.io/ies-baseline/)** | `Apache-2.0` | Offline 5-pillar scanner for AI-era app routes, `.mcp.json` configs, local dev listeners, CI workflows, and post-quantum readiness (Dual-Lens Founder/Engineer report + SARIF Action). |
+| **[`aegis-bot-shield`](https://github.com/Inception-Engine-Systems/aegis-bot-shield)** | **[Launch Prompt & Unicode X-Ray →](https://inception-engine-systems.github.io/aegis-bot-shield/)** | `Apache-2.0` | Sub-2ms prompt-smuggling & invisible-Unicode filter (`U+E0000..U+E007F`, bidi overrides), sliding-window retry detector, GitHub PR sybil/slop gate, and `<=300s` HMAC passports. |
+| **[`dxf-acis`](https://github.com/Inception-Engine-Systems/dxf-acis)** | **[Launch ACIS / 3DSOLID Inspector →](https://inception-engine-systems.github.io/dxf-acis/)** | `LGPL-2.1+` | Clean-room Python parser, watertight manifold mesher (`.glb` / `.stl` / `.obj`), and native FreeCAD `Part` B-Rep importer for Autodesk DXF `3DSOLID` and Spatial ACIS `.sat` / `.sab` solids. |
+| **[`nocturne-loom`](https://github.com/Inception-Engine-Systems/nocturne-loom)** | **[Launch Teletext Studio →](https://inception-engine-systems.github.io/nocturne-loom/)** | `MIT` | 1980s World System Teletext (`40×24` mosaic framing + Hamming `8/4` forward error correction) rebuilt as a zero-login incident runbook and broadcast desk. |
+
+---
+
+### Quick Terminal Usage (Zero Clone Required)
+
+```bash
+# Run an offline 5-pillar baseline scan on any local repository
+uvx --from git+https://github.com/Inception-Engine-Systems/ies-baseline ies-baseline scan .
+
+# Inspect DXF 3DSOLID / ACIS SAT & SAB payloads or convert to watertight GLB/STL
+uvx --from git+https://github.com/Inception-Engine-Systems/dxf-acis dxf-acis inspect drawing.dxf
+```
+
+---
+
+### How We Work
+
+- **Instant Browser Verification:** Flagship tools pair their CLI/library with a 100% client-side GitHub Pages micro-app so engineers can inspect configs, payloads, or geometry in one click without uploading data to a server.
+- **Clean-Room Provenance:** Explicit SPDX open-source licensing (`Apache-2.0`, `MIT`, `LGPL-2.1-or-later`), pinned GitHub Actions (`SHA-256` commit pins), and deterministic unit tests on every release.
+- **Privacy by Architecture:** Tools execute inside your own terminal, CI runner, edge worker, or browser tab — never phoning home.
+
+---
+
+**Links:** [justinaharoni.com](https://justinaharoni.com) · [Engineering Field Notes (`@jaharoni`)](https://medium.com/@jaharoni) · [@jaharoni on GitHub](https://github.com/jaharoni) · [Security Policy](https://github.com/Inception-Engine-Systems/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/Inception-Engine-Systems/.github/blob/main/CONTRIBUTING.md)

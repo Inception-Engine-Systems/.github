@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Inception Engine Systems — Clean-Room Software &amp; Applied Systems Lab">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131316"/>
+      <stop offset="55%" stop-color="#18181d"/>
+      <stop offset="100%" stop-color="#121413"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2c275"/>
+      <stop offset="100%" stop-color="#c8a458"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="238" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Architectural corner ticks -->
+  <path d="M 36 44 L 36 32 L 48 32" fill="none" stroke="#e2c275" stroke-opacity="0.65" stroke-width="1.5"/>
+  <path d="M 1164 44 L 1164 32 L 1152 32" fill="none" stroke="#e2c275" stroke-opacity="0.65" stroke-width="1.5"/>
+  <path d="M 36 196 L 36 208 L 48 208" fill="none" stroke="#e2c275" stroke-opacity="0.65" stroke-width="1.5"/>
+  <path d="M 1164 196 L 1164 208 L 1152 208" fill="none" stroke="#e2c275" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Top eyebrow -->
+  <circle cx="64" cy="64" r="4" fill="#34d399"/>
+  <text x="78" y="68" fill="#a8a49c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2">CLEAN-ROOM ENGINEERING · ZERO-TELEMETRY TOOLS · INTERACTIVE MICRO-APPS</text>
+
+  <!-- Main Title -->
+  <text x="60" y="124" fill="#f5f3ed" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Inception Engine Systems</text>
+  <rect x="60" y="142" width="76" height="2.5" rx="1.25" fill="url(#brass)"/>
+
+  <!-- Subtitle -->
+  <text x="60" y="176" fill="#c7c3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Practical open-source utilities, protocol &amp; CAD parsers, and zero-setup browser workbenches born from real engineering solves.</text>
+
+  <!-- Right spec badge -->
+  <g transform="translate(918, 52)">
+    <rect width="222" height="136" rx="10" fill="#1d1d23" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="20" y="32" fill="#e2c275" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">RUNTIME INVARIANTS</text>
+    <line x1="20" y1="44" x2="202" y2="44" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="20" y="68" fill="#ece9e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Egress      : 0 network calls</text>
+    <text x="20" y="90" fill="#ece9e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Core Deps   : stdlib-first</text>
+    <text x="20" y="112" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Web Demos   : 100% in-browser</text>
+  </g>
+</svg>

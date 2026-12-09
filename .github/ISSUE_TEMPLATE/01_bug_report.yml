@@ -1,0 +1,31 @@
+name: Bug Report
+description: Report a reproducible defect, false positive, or parser edge case
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. Minimal, offline reproduction inputs help us ship a verified fix quickly.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the unexpected behavior vs. expected behavior.
+      placeholder: "Running `ies-baseline scan` on a composite GitHub Action flagged..."
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction Input or Steps
+      description: Redact any real credentials or proprietary data before pasting.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (OS, Python / Node / Browser version, Commit or Release Tag)
+      placeholder: "Linux x86_64 · Python 3.12 · v0.1.0"
+    validations:
+      required: true

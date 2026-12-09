@@ -6,16 +6,19 @@
 - **ies-baseline** (`Apache-2.0`)
   - Repo: https://github.com/Inception-Engine-Systems/ies-baseline
   - Live Browser Checkup: https://inception-engine-systems.github.io/ies-baseline/
+  - GitHub Marketplace Action: https://github.com/marketplace/actions/ies-baseline-security-scanner
   - Scope: Zero-telemetry 5-pillar offline security scanner for AI-era app routes, `.mcp.json` configs, local dev ports, CI workflows, and post-quantum readiness. Outputs terminal summary, SARIF 2.1.0, JSON, and Dual-Lens Founder/Engineer HTML reports.
 
 - **aegis-bot-shield** (`Apache-2.0`)
   - Repo: https://github.com/Inception-Engine-Systems/aegis-bot-shield
   - Live Unicode & Prompt X-Ray: https://inception-engine-systems.github.io/aegis-bot-shield/
+  - GitHub Marketplace Action: https://github.com/marketplace/actions/aegis-bot-shield-pr-and-prompt-gate
   - Scope: Sub-2ms indirect prompt-injection & invisible-Unicode (`U+E0000..U+E007F`, bidi override) filter, sliding-window iterative-retry velocity detector, GitHub PR sybil/slop gate Action, and `<=300s` HMAC-SHA256 machine passports for Python ASGI and Cloudflare Workers.
 
 - **dxf-acis** (`LGPL-2.1-or-later`)
   - Repo: https://github.com/Inception-Engine-Systems/dxf-acis
   - Live ACIS / 3DSOLID Inspector: https://inception-engine-systems.github.io/dxf-acis/
+  - GitHub Marketplace Action: https://github.com/marketplace/actions/dxf-acis-3dsolid-manifold-verifier
   - Scope: Clean-room, zero-dependency Python parser, watertight manifold triangle mesher (`.glb`, `.stl`, `.obj`), and native FreeCAD `Part` B-Rep importer for Autodesk DXF `3DSOLID` / `REGION` / `BODY` / `SURFACE` and Spatial ACIS `.sat` / `.sab` solids.
 
 - **nocturne-loom** (`MIT`)
